@@ -174,7 +174,11 @@ update dependencies
 - add tsc and @magic/lint checks
 - update dependencies
 
-#### 0.0.26 - unreleased
+#### 0.0.26
+
+- update dependencies
+
+#### 0.0.27 - unreleased
 
 ### import / usage
 
