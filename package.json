@@ -49,12 +49,12 @@
     "@magic-modules/no-spy": "0.0.9",
     "@magic-modules/pre": "0.0.12",
     "@magic-themes/docs": "0.0.15",
-    "@magic/core": "0.0.161",
-    "@magic/format": "0.0.79",
-    "@magic/fs": "0.0.40",
-    "@magic/lint": "0.0.5",
-    "@magic/log": "0.1.26",
-    "@magic/test": "0.3.55",
+    "@magic/core": "0.0.166",
+    "@magic/format": "0.0.86",
+    "@magic/fs": "0.0.41",
+    "@magic/lint": "0.0.9",
+    "@magic/log": "0.1.27",
+    "@magic/test": "0.3.66",
     "@types/mime-db": "1.43.6",
     "mime-db": "1.54.0",
     "typescript": "npm:@typescript/typescript6"
@@ -64,6 +64,6 @@
   },
   "engineStrict": true,
   "allowScripts": {
-    "@swc/core@1.15.47": true
+    "@swc/core@1.16.22": true
   }
 }
