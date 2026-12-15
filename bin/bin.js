@@ -6,10 +6,9 @@ import fs from '@magic/fs'
 import log from '@magic/log'
 import is from '@magic/types'
 
-import overwrites from './overwrites.js'
-import additions from './additions.js'
-
 import { default as mimes } from 'mime-db'
+import additions from './additions.js'
+import overwrites from './overwrites.js'
 
 const sortByKey = ([extA], [extB]) => (extA > extB ? 1 : -1)
 

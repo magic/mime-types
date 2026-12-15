@@ -1,11 +1,9 @@
 import { deep } from '@magic/test'
 
 import mimedb from 'mime-db'
-
-import mimes from '../src/index.js'
-
-import overwrites from '../bin/overwrites.js'
 import additions from '../bin/additions.js'
+import overwrites from '../bin/overwrites.js'
+import mimes from '../src/index.js'
 
 const mimesMap: Record<string, string> = mimes
 const overwritesMap: Record<string, string> = overwrites
