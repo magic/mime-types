@@ -50,14 +50,14 @@
     "@magic-modules/pre": "0.0.12",
     "@magic-themes/docs": "0.0.15",
     "@magic/core": "0.0.166",
-    "@magic/format": "0.0.86",
-    "@magic/fs": "0.0.41",
-    "@magic/lint": "0.0.9",
-    "@magic/log": "0.1.27",
-    "@magic/test": "0.3.66",
+    "@magic/format": "0.0.88",
+    "@magic/fs": "0.0.42",
+    "@magic/lint": "0.0.11",
+    "@magic/log": "0.1.28",
+    "@magic/test": "0.3.73",
     "@types/mime-db": "1.43.6",
     "mime-db": "1.54.0",
-    "typescript": "npm:@typescript/typescript6"
+    "typescript": "7.1.2"
   },
   "engines": {
     "node": ">=14.15.4"
