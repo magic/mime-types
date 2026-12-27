@@ -1,4 +1,4 @@
-export const compressibles: {
+export declare const compressibles: {
   readonly '1km': true
   readonly '3gpp': false
   readonly '7z': false
